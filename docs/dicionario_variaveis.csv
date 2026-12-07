@@ -1,0 +1,30 @@
+variavel,tipo_pandas,preenchimento_pct,exemplo,tipo_dataset_card,descricao,unidade
+imdb_id,object,100.0,tt0066498,Texto,Identificador unico do filme no IMDb (chave de integracao),-
+tmdb_id,int64,100.0,88953,Numerica discreta,Identificador unico do filme na TMDb,-
+titulo,object,100.0,The Ear,Texto,"Titulo de exibicao do filme, conforme TMDb (en-US)",-
+titulo_original,object,100.0,Ucho,Texto,"Titulo original do filme, no idioma nativo de producao",-
+url_wikipedia,object,100.0,https://en.wikipedia.org/wiki/The_Ear,Texto,URL do artigo da Wikipedia em ingles correspondente,-
+estreia_usd,float64,17.0,2692087.0,Numerica continua,"Bilheteria do fim de semana de estreia, extraida de prosa livre da Wikipedia",USD
+bilheteria_total_usd,float64,62.1,27734391.0,Numerica continua,Bilheteria mundial total; TMDb e a fonte primaria e a Wikipedia complementa lacunas,USD
+orcamento_usd,float64,49.2,83038.0,Numerica continua,Orcamento de producao; TMDb e a fonte primaria e a Wikipedia complementa lacunas,USD
+generos,object,100.0,Mystery; Drama; Thriller,Categorica (multivalorada),"Generos do filme, separados por virgula",-
+duracao_min,Int64,99.9,95,Numerica discreta,Duracao do filme,minutos
+idioma_original,object,100.0,cs,Categorica,Codigo ISO 639-1 do idioma original de producao,-
+pais_producao,object,100.0,XC,Categorica (multivalorada),Codigo(s) ISO 3166-1 do(s) pais(es) de producao,-
+produtoras_tmdb,object,100.0,Filmové studio Barrandov,Texto,"Produtoras do filme, conforme TMDb",-
+wiki_distribuidora,object,86.2,Ústřední půjčovna filmů,Categorica,"Distribuidora, extraida da infobox da Wikipedia e padronizada",-
+diretor,object,100.0,Karel Kachyňa,Texto,Nome do(s) diretor(es),-
+elenco_principal,object,100.0,Radoslav Brzobohatý; Jiřina Bohdalová; Jiří Císler; Miloslav Holub; Milica Kolofíková,Texto,Nomes dos atores do elenco principal,-
+eh_franquia,bool,100.0,False,Booleana,Indica se o filme pertence a uma colecao/franquia na TMDb,-
+franquia_nome,object,18.2,Texas Chainsaw Massacre Collection,Texto,"Nome da franquia/colecao, quando aplicavel",-
+data_lancamento,datetime64[ns],100.0,1990-01-01 00:00:00,Data/hora,"Data de lancamento em cinema, conforme TMDb",-
+ano_lancamento,Int64,100.0,1990,Numerica discreta,Ano extraido de data_lancamento,ano
+mes_lancamento,Int64,100.0,1,Numerica discreta,Mes extraido de data_lancamento,mes (1-12)
+semana_lancamento,Int64,100.0,1,Numerica discreta,Semana ISO do ano extraida de data_lancamento,semana (1-53)
+temporada_lancamento,object,100.0,janeiro_fevereiro,Categorica,"Janela sazonal do lancamento: verao nos EUA, fim de ano, janeiro/fevereiro ou regular",-
+concorrentes_na_semana,Int64,100.0,0,Numerica discreta,Numero de outros filmes da base lancados na mesma semana e ano,contagem
+nota_media,float64,100.0,7.247,Numerica continua,Nota media das avaliacoes de usuarios na TMDb,escala 0-10
+num_avaliacoes,Int64,100.0,73,Numerica discreta,Numero de avaliacoes de usuarios na TMDb,contagem
+popularidade,float64,100.0,1.0923,Numerica continua,"Indice de popularidade da TMDb, uma metrica proprietaria",-
+divergencia_orcamento,float64,29.4,0.0,Numerica continua,"Divergencia relativa entre o orcamento reportado por TMDb e por Wikipedia, quando ambos disponiveis",proporcao
+estreia_evidencia,object,18.7,"However, the release date was soon pushed to the following year and it opened in 1,107 theaters on January 12, 1990, grossing $2,692,087 in its opening weekend, ranking a low number 11, with an average gross of $2,431 per theater.",Texto,"Frase original da Wikipedia de onde estreia_usd foi extraido, para fins de auditoria",-

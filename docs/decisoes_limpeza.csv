@@ -1,0 +1,16 @@
+etapa,decisao,motivo,linhas_afetadas
+parsing,correcao pontual de 32 registros com faixa '$X-$Y',"reprocessados a partir do texto ja armazenado (estreia_evidencia/wiki_*_texto), sem reparse completo do HTML; impacto medido em 0.24% da base",32.0
+chave,TMDb: descartados registros sem imdb_id valido,sem a chave o registro nao pode ser integrado nem auditado,50.0
+integracao,join por imdb_id; base restrita aos 24224 filmes presentes nas duas fontes,um filme sem os dois lados nao sustenta a pergunta de pesquisa,3725.0
+monetario,orcamento_tmdb: valor 0 convertido para ausente (NaN),"na TMDb, 0 significa 'campo nao preenchido', nao 'valor igual a zero'",14119.0
+monetario,receita_tmdb: valor 0 convertido para ausente (NaN),"na TMDb, 0 significa 'campo nao preenchido', nao 'valor igual a zero'",12595.0
+monetario,wiki_orcamento: 1548 valores em moeda diferente de USD nao reconciliados,"sem taxa de cambio historica, converter introduziria erro maior que o ganho",1548.0
+monetario,wiki_bilheteria: 1159 valores em moeda diferente de USD nao reconciliados,"sem taxa de cambio historica, converter introduziria erro maior que o ganho",1159.0
+monetario,TMDb como fonte primaria; Wikipedia preenche o que estiver ausente,a TMDb e padronizada em USD; a Wikipedia cobre lacunas da TMDb,5232.0
+categorica,wiki_distribuidora: 6943 -> 6943 (strip) -> 6937 (mapa de sinonimos),strip remove espacos extras; o mapa consolida grafias diferentes do mesmo estudio (revisar e expandir a partir do Top 15 impresso acima),
+divergencia,divergencia de orcamento medida e mantida na coluna 'divergencia_orcamento',documenta a discordancia entre fontes sem escolher arbitrariamente uma delas,361.0
+monetario,duracao_min: 17 valores zero convertidos para ausente (NaN),"mesma logica do orcamento/receita: 0 minutos e fisicamente impossivel, e sinal de campo nao preenchido na origem",17.0
+derivadas,"criadas: temporada_lancamento, eh_franquia, concorrentes_na_semana","atributos exigidos pela pergunta de pesquisa (sazonalidade, franquia, concorrencia) que nao vem prontos de nenhuma das fontes",
+auditoria,estreia maior que bilheteria total foi anulada,impossivel por definicao; indica erro de extracao (numero de outro contexto),67.0
+auditoria,"estreia_usd: 1 valores acima de 500,000,000 USD invalidados",erro de digitacao no artigo da Wikipedia (numero completo + 'million' redundante); evidencia preservada em estreia_evidencia para conferencia manual,1.0
+auditoria,"orcamento_usd: 2 valores acima de 500,000,000 USD invalidados",mesmo padrao de erro de digitacao na Wikipedia (numero completo + multiplicador redundante); evidencia preservada em wiki_orcamento_texto para conferencia manual,2.0
