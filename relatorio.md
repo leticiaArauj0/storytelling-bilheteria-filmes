@@ -5,6 +5,7 @@
 - Membros: Beatriz Quaresma Athaide (22552431), Jonathas Monteiro da Trindade (22551921), Letícia Araújo de Oliveira (22551146), Ruthelene Rodrigues Farias (22552011)
 - Tema da base: bilheteria de filmes (TMDb + Wikipédia), 24.224 filmes, 1990–2025
 - Houve ampliação da base? Não. A modelagem não mostrou erro sistemático que exigisse uma fonte nova.
+- Link do vídeo (não listado): https://www.youtube.com/watch?v=iZDh2L_OFMY (3 min 34 s)
 
 ## 2. Pergunta, persona e Big Idea
 
@@ -20,13 +21,15 @@
 
 | # | Tempo | Ato | O que é dito (resumo) | Gráfico | Origem |
 |---|---|---|---|---|---|
-| 1 | 0:00–0:30 | Gancho | "Na comparação direta, um filme de franquia arrecada, na mediana, 8 vezes mais que um filme avulso. Será que dá para saber quanto o seu vai render antes de lançar?" | Número em destaque (US$ 35,9 mi vs. US$ 4,4 mi) | 02_modelagem.ipynb, seção 11 (`figures/video_01_gancho_franquia.png`); base: 01_eda.ipynb, seção 6.3 |
-| 2 | 0:30–1:15 | Contexto | Bilheteria é muito desigual: a maioria dos filmes arrecada pouco e poucos arrecadam muito | Distribuição da bilheteria (escala log) | 02_modelagem.ipynb, seção 11 (`figures/video_02_contexto_distribuicao.png`); base: 01_eda.ipynb, seção 5 |
-| 3 | 1:15–2:00 | Contexto | Quanto mais caro o filme, maior a bilheteria, de forma consistente (Spearman 0,69) | Dispersão orçamento × bilheteria | 02_modelagem.ipynb, seção 11 (`figures/video_03_contexto_orcamento.png`); base: 01_eda.ipynb, seção 6.1 |
-| 4 | 2:00–2:45 | Tensão | Na comparação direta, filmes de fim de ano arrecadam ~1,9x mais que os de lançamento regular (mediana de US$ 9,7 mi vs. US$ 5,1 mi) e filmes de franquia ~8x mais. Parte disso é só orçamento maior (mediana de US$ 17 mi no fim de ano vs. US$ 12 mi no regular). Quando o modelo já conhece o orçamento, a janela quase não muda a previsão; a concorrência na semana tem associação fraca (Spearman −0,17) | Caixa bilheteria × franquia; bilheteria × temporada | 02_modelagem.ipynb, seção 11 (`figures/video_04_tensao_temporada.png`, `figures/video_05_tensao_calendario_modelo.png`); base: 01_eda.ipynb, seções 6.3 e 6.4 |
-| 5 | 2:45–3:30 | Resolução | Um modelo com só informação pré-lançamento erra por um fator típico de ~4x; o chute "sempre a mediana" erra ~9x | Previsto × real | 02_modelagem.ipynb, seção 11 (`figures/video_06_resolucao_previsto_real.png`); base: seção 7 |
-| 6 | 3:30–4:15 | Resolução | O que mais pesa na previsão é o orçamento; depois dele nenhuma variável pesa muito (idioma, duração, gêneros e franquia ficam entre 0,04 e 0,06 na permutação) e o calendário quase não pesa | Importância por permutação | 02_modelagem.ipynb, seção 11 (`figures/video_07_resolucao_importancia.png`); base: seção 8 |
-| 7 | 4:15–5:00 | Desfecho | Com o orçamento definido, a data de estreia não é a alavanca. Use o modelo para ter uma ordem de grandeza do retorno (erra ~4x), não para prometer retorno nem para escolher a data; associação não é causa; só ~67% dos filmes do modelo têm orçamento informado | Texto/síntese | 02_modelagem.ipynb, seção 11 (`figures/video_08_desfecho.png`); base: seção 10 |
+| 1 | 0:04–0:29 | Gancho | "Na comparação direta, um filme de franquia arrecada, na mediana, 8 vezes mais que um filme avulso. Será que dá para saber quanto o seu vai render antes de lançar?" | Número em destaque (US$ 35,9 mi vs. US$ 4,4 mi) | 02_modelagem.ipynb, seção 11 (`figures/video_01_gancho_franquia.png`); base: 01_eda.ipynb, seção 6.3 |
+| 2 | 0:29–0:59 | Contexto | Bilheteria é muito desigual: a maioria dos filmes arrecada pouco e poucos arrecadam muito | Distribuição da bilheteria (escala log) | 02_modelagem.ipynb, seção 11 (`figures/video_02_contexto_distribuicao.png`); base: 01_eda.ipynb, seção 5 |
+| 3 | 0:59–1:24 | Contexto | Quanto mais caro o filme, maior a bilheteria, de forma consistente (Spearman 0,69) | Dispersão orçamento × bilheteria | 02_modelagem.ipynb, seção 11 (`figures/video_03_contexto_orcamento.png`); base: 01_eda.ipynb, seção 6.1 |
+| 4 | 1:24–2:02 | Tensão | Na comparação direta, filmes de fim de ano arrecadam ~1,9x mais que os de lançamento regular (mediana de US$ 9,7 mi vs. US$ 5,1 mi) e filmes de franquia ~8x mais. Parte disso é só orçamento maior (mediana de US$ 17 mi no fim de ano vs. US$ 12 mi no regular). Quando o modelo já conhece o orçamento, a janela quase não muda a previsão; a concorrência na semana tem associação fraca (Spearman −0,17) | Caixa bilheteria × franquia; bilheteria × temporada | 02_modelagem.ipynb, seção 11 (`figures/video_04_tensao_temporada.png`, `figures/video_05_tensao_calendario_modelo.png`); base: 01_eda.ipynb, seções 6.3 e 6.4 |
+| 5 | 2:02–2:34 | Resolução | Um modelo com só informação pré-lançamento erra por um fator típico de ~4x; o chute "sempre a mediana" erra ~9x | Previsto × real | 02_modelagem.ipynb, seção 11 (`figures/video_06_resolucao_previsto_real.png`); base: seção 7 |
+| 6 | 2:34–2:59 | Resolução | O que mais pesa na previsão é o orçamento; depois dele nenhuma variável pesa muito (idioma, duração, gêneros e franquia ficam entre 0,04 e 0,06 na permutação) e o calendário quase não pesa | Importância por permutação | 02_modelagem.ipynb, seção 11 (`figures/video_07_resolucao_importancia.png`); base: seção 8 |
+| 7 | 2:59–3:29 | Desfecho | Com o orçamento definido, a data de estreia não é a alavanca. Use o modelo para ter uma ordem de grandeza do retorno (erra ~4x), não para prometer retorno nem para escolher a data; associação não é causa; só ~67% dos filmes do modelo têm orçamento informado | Texto/síntese | 02_modelagem.ipynb, seção 11 (`figures/video_08_desfecho.png`); base: seção 10 |
+
+Abertura (0:00–0:04) e encerramento com créditos (3:29–3:34) completam o vídeo; os tempos acima são os do vídeo publicado.
 
 ## 4. Resultado e limitações
 
@@ -47,7 +50,9 @@
 
 | Membro | O que fez |
 |---|---|
-| Beatriz Quaresma Athaide | Revisou os arquivos (notebooks, dados e documentos) e o relatório. |
-| Jonathas Monteiro da Trindade | Revisou os arquivos (notebooks, dados e documentos) e o relatório. |
-| Letícia Araújo de Oliveira | Fez os notebooks `01_eda.ipynb` e `02_modelagem.ipynb`. |
-| Ruthelene Rodrigues Farias | Fez o esboço do relatório. |
+| Beatriz Quaresma Athaide | Revisou os arquivos (notebooks, dados e documentos) e o relatório. Narrou as cenas 5 e 6 do vídeo (resolução). |
+| Jonathas Monteiro da Trindade | Revisou os arquivos (notebooks, dados e documentos) e o relatório. Narrou as cenas 3 e 4 do vídeo (contexto e tensão). |
+| Letícia Araújo de Oliveira | Fez os notebooks `01_eda.ipynb` e `02_modelagem.ipynb`. Narrou as cenas 1 e 2 do vídeo (gancho e contexto). |
+| Ruthelene Rodrigues Farias | Fez o esboço do relatório. Narrou a cena 7 do vídeo (desfecho). |
+
+Narração do vídeo: Letícia (cenas 1 e 2), Jonathas (cenas 3 e 4), Beatriz (cenas 5 e 6) e Ruthelene (cena 7).
