@@ -13,6 +13,8 @@ Projeto da disciplina Ciência de Dados (UFAM). Pergunta: o que ajuda a estimar 
 - `docs/`: `dataset_card.md`, `dicionario_variaveis.csv`, `decisoes_limpeza.csv`
 - `requirements.txt`
 
+Base bruta completa (~1,2 GB) e dataset card em PDF: ver `data/raw/README.md` (links do Google Drive).
+
 ## Como rodar
 `pip install -r requirements.txt` e execute os notebooks em ordem (01, depois 02), a partir da raiz do repositório ou da pasta `notebooks/`. Funciona também no Colab (suba a pasta `data/processed/`).
 
