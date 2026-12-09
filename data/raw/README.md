@@ -12,3 +12,10 @@ Neste repositório:
 - `data/processed/base_tratada.parquet` e `.csv`: a base tratada completa (24.224 filmes), usada pelos notebooks.
 - `docs/proveniencia.md` e `docs/_proveniencia.tsv`: de onde veio cada arquivo e quando.
 - `docs/dataset_card.md`: descrição, limitações e decisões de limpeza.
+
+## Amostra bruta incluída aqui
+Amostra aleatória (semente 42) de 1.000 filmes, com os mesmos filmes nas duas fontes:
+- `amostra_tmdb_extraido_1000.csv`: extração estruturada da TMDb (`tmdb_extraido_1990-2025_20260917T031255Z.csv`, 27.999 filmes).
+- `amostra_wikipedia_extraido_1000.csv`: extração estruturada da Wikipédia (`wikipedia_extraido_20260917T031316Z.csv`, 24.224 filmes).
+- `vies_cobertura_wikipedia.csv`: comparativo de filmes com e sem artigo na Wikipédia (arquivo completo, 2 linhas).
+Os arquivos completos estão no `dados.zip` do Drive.
